@@ -1,0 +1,116 @@
+{
+  "title": "Interference Fit",
+  "seed": 8531,
+  "shots": [
+    {
+      "scene": "iris",
+      "seconds": 12,
+      "count": 6,
+      "energy": 0.52,
+      "twist": 0.62,
+      "mode": 4,
+      "root": 50,
+      "background": "#220e43",
+      "colors": ["#ff2863", "#ff701a", "#ffed57", "#33ffb7", "#008fff", "#853fff"]
+    },
+    {
+      "scene": "stack",
+      "seconds": 10,
+      "count": 8,
+      "energy": 0.65,
+      "twist": 0.86,
+      "mode": 4,
+      "root": 50,
+      "background": "#ff7847",
+      "colors": ["#5e00f1", "#236aff", "#41edff", "#aeffe1", "#fffb7a"]
+    },
+    {
+      "scene": "wave",
+      "seconds": 12,
+      "count": 6,
+      "energy": 0.61,
+      "twist": 0.3,
+      "mode": 4,
+      "root": 55,
+      "background": "#140e4e",
+      "colors": ["#ff2690", "#ff303e", "#ff8023", "#fee01f"]
+    },
+    {
+      "scene": "iris",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.78,
+      "twist": -0.78,
+      "mode": 5,
+      "root": 57,
+      "background": "#064046",
+      "colors": ["#f5ff61", "#91f812", "#02ffad", "#18aeff", "#8d29ff", "#ff2080"]
+    },
+    {
+      "scene": "stack",
+      "seconds": 12,
+      "count": 9,
+      "energy": 0.44,
+      "twist": -0.72,
+      "mode": 3,
+      "root": 50,
+      "background": "#cfbaff",
+      "colors": ["#061362", "#2900c3", "#e71fff", "#ff1868", "#ffa729"]
+    },
+    {
+      "scene": "wave",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.83,
+      "twist": -0.65,
+      "mode": 5,
+      "root": 53,
+      "background": "#2e093c",
+      "colors": ["#ffab00", "#f52e54", "#a422ff", "#3951ff", "#41ffe5"]
+    },
+    {
+      "scene": "stack",
+      "seconds": 10,
+      "count": 7,
+      "energy": 1,
+      "twist": 0.91,
+      "mode": 6,
+      "root": 55,
+      "background": "#ffb934",
+      "colors": ["#ef1938", "#fa1fc0", "#5227fe", "#0833ba"]
+    },
+    {
+      "scene": "wave",
+      "seconds": 14,
+      "count": 10,
+      "energy": 0.84,
+      "twist": 0.53,
+      "mode": 8,
+      "root": 57,
+      "background": "#101559",
+      "colors": ["#fb1b48", "#ff5c21", "#fff150", "#21ebba", "#00c1ff"]
+    },
+    {
+      "scene": "stack",
+      "seconds": 12,
+      "count": 10,
+      "energy": 0.93,
+      "twist": -1,
+      "mode": 5,
+      "root": 55,
+      "background": "#660733",
+      "colors": ["#a201ff", "#3144ff", "#12d4ff", "#37ff81", "#d2ff00", "#ffb812"]
+    },
+    {
+      "scene": "iris",
+      "seconds": 16,
+      "count": 10,
+      "energy": 1,
+      "twist": 1,
+      "mode": 6,
+      "root": 50,
+      "background": "#190c39",
+      "colors": ["#3deaff", "#5350ff", "#df2bff", "#ff2f4e", "#ff9822", "#ffee59"]
+    }
+  ]
+}
