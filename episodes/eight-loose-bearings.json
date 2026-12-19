@@ -1,0 +1,116 @@
+{
+  "title": "Eight Loose Bearings",
+  "seed": 123,
+  "shots": [
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.31,
+      "twist": 0.38,
+      "mode": 3,
+      "root": 48,
+      "background": "#53133c",
+      "colors": ["#ff3775", "#ff8915", "#ffef8a", "#2dffcb"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.41,
+      "twist": 0.45,
+      "mode": 4,
+      "root": 50,
+      "background": "#230855",
+      "colors": ["#17fff5", "#6863ff", "#ff44cd", "#ffec7a"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.47,
+      "twist": 0.5,
+      "mode": 5,
+      "root": 52,
+      "background": "#007570",
+      "colors": ["#ffed74", "#ffa801", "#ff5725", "#ff2351"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.58,
+      "twist": 0.57,
+      "mode": 6,
+      "root": 55,
+      "background": "#ff5525",
+      "colors": ["#fffb5e", "#ff3c79", "#8740ff", "#00ebff"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.69,
+      "twist": 0.62,
+      "mode": 7,
+      "root": 57,
+      "background": "#40008a",
+      "colors": ["#30ffcf", "#53c2ff", "#ff2de0", "#ffe930"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.8,
+      "twist": 0.7,
+      "mode": 8,
+      "root": 60,
+      "background": "#ff8ed8",
+      "colors": ["#ff2659", "#fb8409", "#fff6ab", "#00bdfa"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.84,
+      "twist": -0.75,
+      "mode": 6,
+      "root": 57,
+      "background": "#16155b",
+      "colors": ["#fc1abb", "#ef3550", "#ffed50", "#17eff2"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.88,
+      "twist": -0.82,
+      "mode": 5,
+      "root": 55,
+      "background": "#a363ff",
+      "colors": ["#61ffc8", "#29bbff", "#eb21e1", "#ff6e00"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 0.93,
+      "twist": -0.94,
+      "mode": 4,
+      "root": 50,
+      "background": "#002828",
+      "colors": ["#8aff24", "#02ffbd", "#1db9ff", "#ffc932"]
+    },
+    {
+      "scene": "tumbler",
+      "seconds": 12,
+      "count": 8,
+      "energy": 1,
+      "twist": 1,
+      "mode": 3,
+      "root": 48,
+      "background": "#25053e",
+      "colors": ["#ff2257", "#ff8415", "#ffe749", "#7eff51", "#18faff", "#178aff", "#ba5dff", "#ff31dc"]
+    }
+  ]
+}

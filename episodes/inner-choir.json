@@ -1,0 +1,155 @@
+{
+  "title": "The Inner Choir",
+  "seed": 3,
+  "shots": [
+    {
+      "scene": "cathedral",
+      "seconds": 10,
+      "count": 8,
+      "energy": 0.86,
+      "twist": 0.73,
+      "mode": 4,
+      "root": 47,
+      "background": "#6405ff",
+      "colors": ["#ff8a09", "#16eaff"]
+    },
+    {
+      "scene": "arcology",
+      "seconds": 9,
+      "count": 7,
+      "energy": 0.69,
+      "twist": -0.52,
+      "mode": 4,
+      "root": 47,
+      "background": "#210833",
+      "colors": ["#ff760a", "#00d6ff"]
+    },
+    {
+      "scene": "ferro",
+      "form": "lens",
+      "seconds": 8,
+      "count": 5,
+      "energy": 0.81,
+      "twist": 0.76,
+      "mode": 4,
+      "root": 54,
+      "background": "#65649a",
+      "colors": ["#ff620a", "#14d6ff"]
+    },
+    {
+      "scene": "ferro",
+      "form": "vortex",
+      "seconds": 8,
+      "count": 5,
+      "energy": 0.54,
+      "twist": -0.51,
+      "mode": 4,
+      "root": 52,
+      "background": "#35288d",
+      "colors": ["#1defff", "#ff0461"]
+    },
+    {
+      "scene": "cathedral",
+      "seconds": 10,
+      "count": 6,
+      "energy": 0.9,
+      "twist": -0.6,
+      "mode": 7,
+      "root": 50,
+      "background": "#0b35fd",
+      "colors": ["#fa0476", "#ffce0a"]
+    },
+    {
+      "scene": "arcology",
+      "seconds": 9,
+      "count": 6,
+      "energy": 0.79,
+      "twist": 0.41,
+      "mode": 5,
+      "root": 47,
+      "background": "#1c0648",
+      "colors": ["#f01b62", "#0affef"]
+    },
+    {
+      "scene": "ferro",
+      "form": "fold",
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.74,
+      "twist": 0.32,
+      "mode": 5,
+      "root": 47,
+      "background": "#a13890",
+      "colors": ["#ff504d", "#7d16ff"]
+    },
+    {
+      "scene": "ferro",
+      "form": "crystal",
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.92,
+      "twist": -0.8,
+      "mode": 5,
+      "root": 54,
+      "background": "#383375",
+      "colors": ["#ff8200", "#30d7ff"]
+    },
+    {
+      "scene": "cathedral",
+      "seconds": 11,
+      "count": 10,
+      "energy": 1,
+      "twist": 0.41,
+      "mode": 3,
+      "root": 55,
+      "background": "#b0110e",
+      "colors": ["#17e1ff", "#8d14ff"]
+    },
+    {
+      "scene": "ferro",
+      "form": "vortex",
+      "seconds": 8,
+      "count": 8,
+      "energy": 0.68,
+      "twist": 0.68,
+      "mode": 5,
+      "root": 54,
+      "background": "#52358a",
+      "colors": ["#28c4ff", "#ee1c82"]
+    },
+    {
+      "scene": "arcology",
+      "seconds": 10,
+      "count": 8,
+      "energy": 0.94,
+      "twist": -0.75,
+      "mode": 4,
+      "root": 52,
+      "background": "#250f42",
+      "colors": ["#410efa", "#ff5210"]
+    },
+    {
+      "scene": "ferro",
+      "form": "lens",
+      "seconds": 9,
+      "count": 4,
+      "energy": 0.56,
+      "twist": 0.39,
+      "mode": 4,
+      "root": 47,
+      "background": "#463772",
+      "colors": ["#7306f1", "#ff9e12"]
+    },
+    {
+      "scene": "cathedral",
+      "seconds": 12,
+      "count": 9,
+      "energy": 0.97,
+      "twist": 0.97,
+      "mode": 5,
+      "root": 47,
+      "background": "#ff5b00",
+      "colors": ["#6306ff", "#40fff7"]
+    }
+  ]
+}

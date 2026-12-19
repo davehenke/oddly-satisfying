@@ -1,0 +1,174 @@
+{
+  "title": "Wildfire",
+  "seed": 19,
+  "shots": [
+    {
+      "scene": "pyre",
+      "mode": 3,
+      "seconds": 8,
+      "count": 8,
+      "energy": 0.83,
+      "twist": 0.73,
+      "root": 45,
+      "background": "#0a0213",
+      "colors": ["#ff3001", "#4d06ff"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 4,
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.67,
+      "twist": -0.66,
+      "root": 45,
+      "background": "#0a0213",
+      "colors": ["#ff2403", "#ff0081"]
+    },
+    {
+      "scene": "ferro",
+      "form": "fold",
+      "mode": 5,
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.76,
+      "twist": -0.63,
+      "root": 52,
+      "background": "#56194b",
+      "colors": ["#ff3511", "#c90c80"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 6,
+      "seconds": 8,
+      "count": 5,
+      "energy": 0.55,
+      "twist": 0.7,
+      "root": 50,
+      "background": "#0a0213",
+      "colors": ["#ff4103", "#901efe"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 7,
+      "seconds": 8,
+      "count": 7,
+      "energy": 0.82,
+      "twist": -0.89,
+      "root": 45,
+      "background": "#0a0213",
+      "colors": ["#ff1600", "#0d62ff"]
+    },
+    {
+      "scene": "arcology",
+      "mode": 4,
+      "seconds": 8,
+      "count": 7,
+      "energy": 0.96,
+      "twist": 0.52,
+      "root": 45,
+      "background": "#200b32",
+      "colors": ["#ff500a", "#1cecff"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 5,
+      "seconds": 8,
+      "count": 10,
+      "energy": 1,
+      "twist": 0.62,
+      "root": 48,
+      "background": "#0a0213",
+      "colors": ["#ff4805", "#13afff"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 4,
+      "seconds": 8,
+      "count": 5,
+      "energy": 0.85,
+      "twist": -0.93,
+      "root": 50,
+      "background": "#0a0213",
+      "colors": ["#ff1800", "#03ffee"]
+    },
+    {
+      "scene": "ferro",
+      "form": "crystal",
+      "mode": 5,
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.88,
+      "twist": 0.31,
+      "root": 52,
+      "background": "#56194b",
+      "colors": ["#f74900", "#0da4ff"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 8,
+      "seconds": 8,
+      "count": 6,
+      "energy": 0.71,
+      "twist": 0.51,
+      "root": 45,
+      "background": "#0a0213",
+      "colors": ["#4430ff", "#ff3f03"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 6,
+      "seconds": 8,
+      "count": 8,
+      "energy": 0.95,
+      "twist": -0.83,
+      "root": 48,
+      "background": "#0a0213",
+      "colors": ["#ff2601", "#8901ff"]
+    },
+    {
+      "scene": "ferro",
+      "form": "vortex",
+      "mode": 5,
+      "seconds": 8,
+      "count": 7,
+      "energy": 0.91,
+      "twist": -0.84,
+      "root": 50,
+      "background": "#56194b",
+      "colors": ["#ff4500", "#fb006f"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 7,
+      "seconds": 8,
+      "count": 9,
+      "energy": 0.92,
+      "twist": 0.98,
+      "root": 52,
+      "background": "#0a0213",
+      "colors": ["#ff1903", "#ff7d00"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 5,
+      "seconds": 8,
+      "count": 10,
+      "energy": 1,
+      "twist": -0.93,
+      "root": 52,
+      "background": "#0a0213",
+      "colors": ["#ff4a0b", "#bf00ff"]
+    },
+    {
+      "scene": "pyre",
+      "mode": 8,
+      "seconds": 8,
+      "count": 5,
+      "energy": 0.48,
+      "twist": 0.39,
+      "root": 45,
+      "background": "#0a0213",
+      "colors": ["#ff3100", "#4101ff"]
+    }
+  ]
+}
